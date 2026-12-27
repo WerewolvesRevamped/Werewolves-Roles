@@ -1,0 +1,8 @@
+**Frozen** | Attribute
+__Basics__
+The attribute of the ice royals team. Frozen players votes do not count on any polls but appear normal.
+
+__Formalized__
+Starting:
+  • Manipulate @Self's `hidden public voting power` to `0` (~Attribute)
+  • Manipulate @Self's `hidden private voting power` to `0` (~Attribute)
