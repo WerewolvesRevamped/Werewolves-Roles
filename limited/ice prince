@@ -1,0 +1,19 @@
+**Ice Prince** | Solo Miscellaneous - Ice Royals | Limited
+__Basics__
+The Ice Prince wins with the ice king. It joins a channel with the ice king to communicate securely.
+__Details__
+The Ice Prince occurs in place of a second ice king.
+If a player attempts to copy the ice king they will become an Ice Prince.
+If there is no ice king left the Ice Prince will become one.
+If the Ice Prince is attacked by a frozen player, the attack fails.
+
+__Simplified__
+The Ice Prince wins with the ice king. It joins a channel with the ice king to communicate securely.
+If there is no ice king left the Ice Prince will become one.
+
+__Formalized__
+Passive: Role Change @Self to `Ice King` [Condition: not (@(Role:Ice-King) exists)]
+On Visited [Killing]: Cancel [Attribute: @Visitor has `Frozen`]
+
+__Card__
+The Ice Prince is the heir to the Icy Throne.
