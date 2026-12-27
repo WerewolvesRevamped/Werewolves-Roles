@@ -67,6 +67,8 @@
     "flute_charmer.1": "Which player would you like to charm?",
     "pyromancer.1": "You may choose to either powder a player or to ignite all powdered players",
     "pyromancer.2": "Which player would you like to powder?",
+    "ice_king.1": "Which player would you like to freeze?",
+    "ice_king.2": "You may submit a player and an amount of votes to cast against them.",
     "firebug.1": "You may choose to either bug a player or ward a player",
     "firebug.2": "Who would you like to ward?",
     "firebug.3": "Who would you like to bug?",
