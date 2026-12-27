@@ -1,0 +1,10 @@
+**Ice Royals** | Ice Royals Team Group
+__Basics__
+The Ice Royals group contains all members of the Ice Royals team.
+__Members__
+<?IceKing:> Ice King
+<?IcePrince:> Ice Prince
+
+__Formalized__
+Unique Group
+On Disbandment: Remove `Frozen` from @All [Condition: not (@(Align:Ice-Royals) exists)]
