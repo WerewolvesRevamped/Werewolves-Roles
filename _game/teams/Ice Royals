@@ -1,0 +1,7 @@
+**Ice Royals Team**
+__Basics__
+The Ice Royals wins when all players are either dead, frozen, unaligned or part of the Ice Royal team. All members of the team know each other.
+
+__Formalized__
+Win Condition: @(Alignment:Ice-Royal), @(Attr:Frozen), @(Class:Unaligned)
+On Join: Add @Joiner to #Ice-Royals
