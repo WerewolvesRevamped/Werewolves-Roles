@@ -13,7 +13,9 @@ Each day, the Ice King may cast invisible votes against a player.
 When everyone is dead, unaligned, frozen or an ice royal, the Ice King wins.
 
 __Formalized__
-N/A
+Immediate Night: Apply `Frozen` to @Selection [Attribute: @Selection lacks `Frozen`]
+Immediate Day: Manipulate `Lynch` Poll (@Selection has @SecondarySelection hidden votes) (~Phase) [Condition: @SecondarySelection > 0, Condition: @SecondarySelection ≤ @(Attr:Frozen)->Count]
+On Visited [Killing]: Cancel [Attribute: @Visitor has `Frozen`]
 
 __Card__
 The Ice King wants to freeze people into Ice Sculptures.
