@@ -96,5 +96,6 @@
     "hexed_wolf.1": "You may choose a *hexed* player to investigate - the result will be sent to you.",
     "hexed_wolf.2": "You may choose a *hexed* player to investigate - the result will be sent to the wolfpack.",
     "immortal.1": "You may choose your vote count for the next day (1-3). If you do not submit, your vote defaults to 1.",
-    "immortal.2": "You may choose to become a Reaper."
+    "immortal.2": "You may choose to become a Reaper.",
+    "present.1": "You may choose a player to give a present to."
 }
