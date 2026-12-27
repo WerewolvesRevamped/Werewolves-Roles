@@ -14,7 +14,7 @@ When everyone is dead, unaligned, frozen or an ice royal, the Ice King wins.
 
 __Formalized__
 Immediate Night: Apply `Frozen` to @Selection [Attribute: @Selection lacks `Frozen`] |ice_king.1|
-Immediate Day: Manipulate `Lynch` Poll (@Selection has @SecondarySelection hidden votes) (~Phase) [Condition: @SecondarySelection ≥ 0, Condition: @SecondarySelection ≤ @(Attr:Frozen)->Count] |ice_king.2|
+Immediate Day: Manipulate `Lynch` Poll (@Selection has @SecondarySelection hidden votes) (~Phase) [Temporal: Day 1+, Condition: @SecondarySelection ≥ 0, Condition: @SecondarySelection ≤ @(Attr:Frozen)->Count] |ice_king.2|
 On Visited [Killing]: Cancel [Attribute: @Visitor has `Frozen`]
 
 __Card__
